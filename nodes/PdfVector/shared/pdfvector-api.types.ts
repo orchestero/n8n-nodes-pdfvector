@@ -432,7 +432,7 @@ export interface operations {
         requestBody: {
             content: {
                 "application/json": {
-                    /** @description URL of the document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Document file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -468,7 +468,7 @@ export interface operations {
                     };
                 };
                 "multipart/form-data": {
-                    /** @description URL of the document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Document file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -551,7 +551,7 @@ export interface operations {
         requestBody: {
             content: {
                 "application/json": {
-                    /** @description URL of the document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Document file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -591,7 +591,7 @@ export interface operations {
                     };
                 };
                 "multipart/form-data": {
-                    /** @description URL of the document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Document file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -678,7 +678,7 @@ export interface operations {
         requestBody: {
             content: {
                 "application/json": {
-                    /** @description URL of the document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Document file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -717,7 +717,7 @@ export interface operations {
                     };
                 };
                 "multipart/form-data": {
-                    /** @description URL of the document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Document file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -824,7 +824,7 @@ export interface operations {
         requestBody: {
             content: {
                 "application/json": {
-                    /** @description URL of the identity document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the identity document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Identity document file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -860,7 +860,7 @@ export interface operations {
                     };
                 };
                 "multipart/form-data": {
-                    /** @description URL of the identity document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the identity document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Identity document file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -943,7 +943,7 @@ export interface operations {
         requestBody: {
             content: {
                 "application/json": {
-                    /** @description URL of the identity document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the identity document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Identity document file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -983,7 +983,7 @@ export interface operations {
                     };
                 };
                 "multipart/form-data": {
-                    /** @description URL of the identity document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the identity document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Identity document file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -1070,7 +1070,7 @@ export interface operations {
         requestBody: {
             content: {
                 "application/json": {
-                    /** @description URL of the identity document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the identity document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Identity document file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -1097,7 +1097,7 @@ export interface operations {
                     };
                 };
                 "multipart/form-data": {
-                    /** @description URL of the identity document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the identity document file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Identity document file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -1170,7 +1170,7 @@ export interface operations {
         requestBody: {
             content: {
                 "application/json": {
-                    /** @description URL of the invoice file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the invoice file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Invoice file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -1206,7 +1206,7 @@ export interface operations {
                     };
                 };
                 "multipart/form-data": {
-                    /** @description URL of the invoice file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the invoice file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Invoice file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -1289,7 +1289,7 @@ export interface operations {
         requestBody: {
             content: {
                 "application/json": {
-                    /** @description URL of the invoice file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the invoice file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Invoice file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -1329,7 +1329,7 @@ export interface operations {
                     };
                 };
                 "multipart/form-data": {
-                    /** @description URL of the invoice file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the invoice file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Invoice file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -1416,7 +1416,7 @@ export interface operations {
         requestBody: {
             content: {
                 "application/json": {
-                    /** @description URL of the invoice file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the invoice file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Invoice file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -1443,7 +1443,7 @@ export interface operations {
                     };
                 };
                 "multipart/form-data": {
-                    /** @description URL of the invoice file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the invoice file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Invoice file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -1514,7 +1514,7 @@ export interface operations {
         requestBody: {
             content: {
                 "application/json": {
-                    /** @description URL of the bank statement file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the bank statement file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Bank statement file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -1550,7 +1550,7 @@ export interface operations {
                     };
                 };
                 "multipart/form-data": {
-                    /** @description URL of the bank statement file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the bank statement file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Bank statement file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -1633,7 +1633,7 @@ export interface operations {
         requestBody: {
             content: {
                 "application/json": {
-                    /** @description URL of the bank statement file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the bank statement file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Bank statement file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -1673,7 +1673,7 @@ export interface operations {
                     };
                 };
                 "multipart/form-data": {
-                    /** @description URL of the bank statement file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the bank statement file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Bank statement file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -1760,7 +1760,7 @@ export interface operations {
         requestBody: {
             content: {
                 "application/json": {
-                    /** @description URL of the bank statement file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the bank statement file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Bank statement file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
@@ -1787,7 +1787,7 @@ export interface operations {
                     };
                 };
                 "multipart/form-data": {
-                    /** @description URL of the bank statement file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. */
+                    /** @description URL of the bank statement file to fetch and parse. A URL without a scheme (example.com/file.pdf) is fetched over https. For a file on your computer, send it with file or base64 instead. */
                     url?: string;
                     /** @description Bank statement file upload via multipart form-data (PDF, DOCX, XLSX, PPTX, DOC, XLS, PPT, CSV, PNG, JPG, TIFF, BMP, HEIF, TXT, MD, TSV, XML, RTF, HTML, ODT, ODS, ODP, EPUB, BIB, RIS, NBIB, ENW) */
                     file?: string;
