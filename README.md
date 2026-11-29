@@ -96,6 +96,10 @@ Identity, Invoice, and Bank Statement **parse** operations only support Auto, Pr
 
 All document operations (except Academic) support an optional **Document ID** field for usage tracking. The ID is returned in the response and saved in your usage records.
 
+## Privacy
+
+The node sends no telemetry: no analytics, error reporting or usage pings. It only calls the PDF Vector domain configured in your credential, adding the header `x-pdfvector-source: n8n` so PDF Vector can attribute those requests to this integration in its own usage records.
+
 ## Compatibility
 
 - **n8n version:** 1.0+
