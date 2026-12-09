@@ -1,5 +1,9 @@
 # Publishes this n8n community node package to npm on every version tag push.
 #
+# Source: https://git.orchestero.com/orchestero/n8n-nodes-pdfvector (Forgejo, since 2026-12-09). This GitHub repo is
+# its read-only push mirror: pv-n8n-release pushes the version tag to Forgejo and the mirror brings it here, which
+# starts this workflow. Never push to this GitHub repo directly.
+#
 # Starting May 1 2026, n8n requires all community nodes to be published via
 # GitHub Actions with npm provenance statements. This workflow satisfies that
 # requirement. Provenance lets anyone cryptographically verify that a package
